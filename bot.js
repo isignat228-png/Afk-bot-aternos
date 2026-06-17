@@ -1,7 +1,7 @@
 const mineflayer = require('mineflayer')
 
 const bot = mineflayer.createBot({
-  host: 'TweksMine.aternos.me',
+  host: 'mule.aternos.me',
   port: 23351,
   username: 'TweksMineAternosBot',
   version: '1.16.5'   // 🔥 ВАЖНО
