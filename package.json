@@ -1,10 +1,8 @@
 {
-  "name": "mc-telegram-bot",
+  "name": "mc-bot",
   "version": "1.0.0",
   "main": "bot.js",
-  "type": "commonjs",
   "dependencies": {
-    "mineflayer": "^4.0.0",
-    "node-telegram-bot-api": "^0.66.0"
+    "mineflayer": "^4.0.0"
   }
 }
