@@ -1,7 +1,7 @@
 {
   "name": "mc-telegram-bot",
   "version": "1.0.0",
-  "main": "telegram.js",
+  "main": "bot.js",
   "type": "commonjs",
   "dependencies": {
     "mineflayer": "^4.0.0",
